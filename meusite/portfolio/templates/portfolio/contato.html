@@ -1,0 +1,71 @@
+{%extends 'core/base.html'%}
+
+{%block title%}     
+    Contato - Meu Portfólio
+{%endblock%}
+
+{%block extra_css%} 
+    .contact-card {
+    max-width: 300px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 12px;
+    background: #f8f9fa;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.2s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
+}
+
+.contact-card h3 {
+    margin-bottom: 5px;
+    color: #2f4156;
+}
+
+.cargo {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.contact-info p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.btn-contato {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px 12px;
+    background-color: #2f4156;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-contato:hover {
+    background-color: #1f2e40;
+}
+{%endblock%}
+
+{%block content%} 
+    <div class="contact-card">
+    <h3>Raí Machado</h3>
+    <p class="cargo">Estudante de Sistemas de Informação</p>
+
+    <div class="contact-info">
+        <p>📧 rai.machado@ufrpe.br</p>
+        <p>📱 (83) 99953-6044</p>
+        <p>💻 github.com/raimachado49</p>
+        <p>🧑‍💻 linkedin.com/in/raí-machado</p>
+    </div>
+
+    <a href="mailto:rai.machado@ufrpe.com" class="btn-contato">
+        Entrar em contato
+    </a>
+</div>
+{%endblock%}

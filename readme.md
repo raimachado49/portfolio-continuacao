@@ -15,7 +15,7 @@ Projeto desenvolvido utilizando Django e Django REST Framework.
 ### Portfolio Web
 
 ```bash
-git clone https://https://github.com/raimachado49/portfolio-continuacao.git
+git clone https://github.com/raimachado49/portfolio-continuacao.git
 ```
 
 ### Microserviço de Notificações
